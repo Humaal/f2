@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(ellipse, #385300, #212900);
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.counter {
+  width: 450px;
+  height: 600px;
+  background: #bef227;
+  border-radius: 12px;
+  box-shadow: 0 25px 100px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  margin-top: 60px;
+  font-size: 32px;
+  opacity: 0.6;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+#value {
+  font-size: 180px;
+  font-weight: 600;
+  color: #1d2507;
+  margin-top: 10px;
+}
+
+#reset i {
+  font-size: 30px;
+  opacity: 0.4;
+  transition: 0.3s;
+}
+
+#reset i:hover {
+  opacity: 0.7;
+}
+
+.buttons {
+  margin-top: auto;
+  width: 100%;
+  height: 110px;
+  display: flex;
+  background: #1d2507;
+  border-radius: 0 0 12px 12px;
+}
+
+.buttons button {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background: #212b06;
+}
+
+.buttons button:last-child {
+  border-left: 1px solid rgba(189,254,0,0.2);
+}
+
+.buttons i {
+  font-size: 40px;
+  color: #bef227;
+}
